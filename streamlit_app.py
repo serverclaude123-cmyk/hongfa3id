@@ -299,7 +299,7 @@ def fmt(v, dp):
 h1, h2 = st.columns([3, 1.4], vertical_alignment="center")
 with h1:
     st.markdown("### Hongfa Smart MCB Monitor")
-    st.caption("PT. Rajawali Kontrol Utama  -  KhursLabs ESP32-S3  -  RS485 / Modbus / MQTT")
+    st.caption("PT. Rajawali Kontrol Utama  -  +62818798941  -  RS485 / Modbus / MQTT")
 with h2:
     status_box = st.empty()
 
